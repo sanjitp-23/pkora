@@ -9,7 +9,7 @@ export const content = {
     { label: 'About', href: '#about' },
     { label: 'Projects', href: '#projects' },
     { label: 'Contact', href: '#contact' },
-    { label: 'Resume', href: '#resume' },
+    { label: 'Resume', href: './Prem-Kumar-K-Resume.pdf' },
   ],
   hero: { title: 'Making Waves', button: 'Meet the operator' },
   // **bold**, and [A|B] for a word that keeps changing.

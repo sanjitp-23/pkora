@@ -455,18 +455,19 @@ main.is-warming *:not(.sr-only) { opacity: 1 !important; }
 
 .groups { position: relative; width: min(calc(1000 * var(--u)), 88vw); margin: calc(50 * var(--u)) auto 0; border-top: 2px solid rgb(4 48 47 / 0.16); }
 .group { border-bottom: 2px solid rgb(4 48 47 / 0.16); }
-.group h3 { margin: 0; font-size: max(18px, calc(30 * var(--u))); }
-.group h3 button { width: 100%; display: flex; align-items: center; justify-content: space-between; min-height: max(56px, calc(84 * var(--u))); padding: 0 calc(12 * var(--u)); border: 0; background: none; color: var(--board); font: inherit; text-align: left; cursor: var(--press); transition: padding 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+/* Dosis is the font the big headings are drawn from. */
+.group h3 { margin: 0; font-family: 'Dosis', 'Sarabun', sans-serif; font-weight: 800; font-size: max(min(23px, 5.5vw), calc(41 * var(--u))); line-height: 1.1; letter-spacing: 0.045em; text-transform: uppercase; }
+.group h3 button { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: max(62px, calc(100 * var(--u))); padding: 0 calc(12 * var(--u)); border: 0; background: none; color: var(--board); font: inherit; letter-spacing: inherit; text-transform: inherit; text-align: left; cursor: var(--press); transition: padding 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
 .group h3 button:hover { padding-left: calc(30 * var(--u)); }
 .group h3 button:focus-visible { outline-color: var(--board); outline-offset: -4px; border-radius: 12px; }
-.group h3 i { position: relative; flex: none; width: 1.5em; height: 1.5em; border-radius: 50%; background: var(--gold); transition: rotate 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
-.group h3 i::before, .group h3 i::after { content: ''; position: absolute; left: 28%; right: 28%; top: calc(50% - 0.055em); height: 0.11em; border-radius: 9px; background: var(--board); }
+.group h3 i { position: relative; flex: none; width: max(32px, calc(46 * var(--u))); height: max(32px, calc(46 * var(--u))); border-radius: 50%; background: var(--gold); transition: rotate 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+.group h3 i::before, .group h3 i::after { content: ''; position: absolute; left: 28%; right: 28%; top: calc(50% - 1.5px); height: 3px; border-radius: 9px; background: var(--board); }
 .group h3 i::after { rotate: 90deg; transition: scale 0.3s; }
 .group.is-open h3 i { rotate: 180deg; }
 .group.is-open h3 i::after { scale: 0 1; }
 .group-fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
 .group.is-open .group-fold { grid-template-rows: 1fr; }
-.group-fold ul { min-height: 0; overflow: hidden; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 0.6em; padding: 0 calc(12 * var(--u)); font-size: max(15px, calc(22 * var(--u))); }
+.group-fold ul { min-height: 0; overflow: hidden; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 0.6em; padding: 0 calc(12 * var(--u)); font-family: 'Dosis', 'Sarabun', sans-serif; font-weight: 700; font-size: max(17px, calc(26 * var(--u))); letter-spacing: 0.025em; }
 .group-fold li { margin-bottom: 0.6em; padding: 0.4em 1.1em; border-radius: 99px; background: var(--board); color: var(--white); }
 .group-fold li:last-child { margin-bottom: 1.5em; }
 

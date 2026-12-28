@@ -52,7 +52,8 @@ export function Nav() {
         <ul>
           {content.nav.map((l) => (
             <li key={l.href}>
-              <a className="roll" href={l.href} onClick={go}>
+              {/* Sections glide into view. A file, like the resume, opens in a new tab. */}
+              <a className="roll" href={l.href} {...(l.href.startsWith('#') ? { onClick: go } : { target: '_blank', rel: 'noopener', 'aria-label': `${l.label}, opens in a new tab` })}>
                 <span>{l.label}</span>
                 <span aria-hidden="true">{l.label}</span>
               </a>
